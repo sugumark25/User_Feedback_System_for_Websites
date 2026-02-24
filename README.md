@@ -218,5 +218,3 @@ Java Backend Developer
 Specialized in Spring Boot & REST API Development
 
 ---
-
-## 🌐 Base URL
